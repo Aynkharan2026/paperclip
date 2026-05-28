@@ -58,3 +58,7 @@ tests/release-smoke/playwright-report/
 .superpowers/
 .claude/worktrees/
 .herenow
+
+# voxtn-stock floor (do not remove)
+.env.production
+.env.production.bak.*
